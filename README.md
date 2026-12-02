@@ -73,6 +73,8 @@ Retails-Sales-Analytics/
 ## Dashboard Preview
 
 Open the dashboard screenshot in the `Screenshots` folder to view the dashboard preview.
+<img width="1368" height="745" alt="Screenshot 2026-12-02 101300" src="https://github.com/user-attachments/assets/e4a7962e-ca46-4e5c-a8f4-9732a6690519" />
+<img width="1372" height="752" alt="Screenshot 2026-12-02 101023" src="https://github.com/user-attachments/assets/6f80d955-f117-4968-81cb-7b52b6ea75e5" />
 
 ## Author
 
