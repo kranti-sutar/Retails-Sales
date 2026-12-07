@@ -76,7 +76,7 @@ Open the dashboard screenshot in the `Screenshots` folder to view the dashboard 
 
 ## Author
 
-**Kranti Sutar**  
+**Kranti Dilip Sutar**  
 B.Sc. Computer Science Graduate  
 Data Science | Data Analytics | Generative AI  
 Pune, Maharashtra, India
