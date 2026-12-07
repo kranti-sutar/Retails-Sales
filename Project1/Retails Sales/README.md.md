@@ -78,6 +78,7 @@ Open the dashboard screenshot in the `Screenshots` folder to view the dashboard 
 
 **Kranti Dilip Sutar**  
 B.Sc. Computer Science Graduate  
+Project: Retails Sales
 Data Science | Data Analytics | Generative AI  
 Pune, Maharashtra, India
 
